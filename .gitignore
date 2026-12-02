@@ -1,8 +1,2 @@
-# **/.env
-# **/backend/.env
-
-
-client/.env
-backend/.env
-client/node-modules
-backend/node-modules
+node_modules/
+.env
